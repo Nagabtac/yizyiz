@@ -18,7 +18,6 @@ public class Task {
     @Column(nullable = false)
     private boolean completed = false;
 
-    // Standard Getters and Setters
     public Long getId() { return id; }
     public void setId(Long id) { this.id = id; }
 
@@ -31,10 +30,9 @@ public class Task {
     public boolean isCompleted() { return completed; }
     public void setCompleted(boolean completed) { this.completed = completed; }
 
-    // No-args Constructor
+
     public Task() {}
 
-    // All-args Constructor
     public Task(Long id, String title, String description, boolean completed) {
         this.id = id;
         this.title = title;
